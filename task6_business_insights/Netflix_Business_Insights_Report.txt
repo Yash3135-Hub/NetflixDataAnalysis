@@ -1,0 +1,19 @@
+NETFLIX BUSINESS INSIGHTS REPORT
+=============================================
+Total titles analyzed: 8,790
+Movies: 6,126 (69.69%)
+TV Shows: 2,664 (30.31%)
+Release year range: 1925 - 2021
+Top listed country: United States (3,240 titles)
+Most common listed genre: International Movies (2,752 genre entries)
+Most common rating: TV-MA (3,205 titles)
+
+BUSINESS RECOMMENDATIONS
+------------------------------
+1. Review the balance between movies and TV shows when planning content acquisition.
+2. Explore underrepresented countries to identify potential regional content opportunities.
+3. Use genre counts to understand the current catalog mix and identify areas for further audience research.
+4. Consider content ratings when planning titles for different audience groups.
+5. Compare release-year trends to understand how the catalog's release-year distribution changes.
+
+Note: These findings describe the provided dataset. They do not prove viewer demand, profitability, or actual audience preferences.
